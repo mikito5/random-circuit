@@ -3,17 +3,17 @@
 Every day, GitHub Actions generates a **random dynamical system**
 and excites it with a **random input signal**.
 
-## Today's Result (2026-11-29)
+## Today's Result (2026-11-30)
 
-- **System**: RLC
+- **System**: RC
 - **Filter kind (random by system)**: high
-- **Parameters**: R=3.808, L=10.00, C=0.50, ωn=0.45, ζ=0.426, Q=1.17
-- **Input**: impulse (area≈1.07)
+- **Parameters**: R=2.00, C=0.10, τ=0.20
+- **Input**: step (A=1.09)
 
 ### Useless judgement
 - **verdict**: **feral**
-- overshoot-ish: 1.000
-- wiggles: 3
+- overshoot-ish: 1.021
+- wiggles: 1
 - FFT peak (output): 0.100 (arb.)
 - rough shape guess from |Y|/|X|: band/flat-ish
 
