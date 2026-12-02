@@ -3,20 +3,20 @@
 Every day, GitHub Actions generates a **random dynamical system**
 and excites it with a **random input signal**.
 
-## Today's Result (2026-12-02)
+## Today's Result (2026-12-03)
 
-- **System**: RC
+- **System**: RL
 - **Filter kind (random by system)**: high
-- **Parameters**: R=10.00, C=5.00, τ=50.00
-- **Input**: step (A=1.44)
+- **Parameters**: R=2.00, L=2.00, τ=1.00
+- **Input**: impulse (area≈1.09)
 
 ### Useless judgement
-- **verdict**: **calm**
-- overshoot-ish: 0.190
-- wiggles: 1
+- **verdict**: **feral**
+- overshoot-ish: 1.000
+- wiggles: 2
 - FFT peak (output): 0.100 (arb.)
 - rough shape guess from |Y|/|X|: band/flat-ish
 
-> The dynamics were suspiciously polite.
+> A resonance-like thing happened. Please do not ask why.
 
 ![result](result.svg)
