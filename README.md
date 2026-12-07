@@ -3,20 +3,20 @@
 Every day, GitHub Actions generates a **random dynamical system**
 and excites it with a **random input signal**.
 
-## Today's Result (2026-12-06)
+## Today's Result (2026-12-07)
 
-- **System**: RLC
-- **Filter kind (random by system)**: high
-- **Parameters**: R=0.168, L=2.00, C=2.00, ωn=0.50, ζ=0.084, Q=5.97
-- **Input**: sine (A=1.21, f=1.34 Hz)
+- **System**: RC
+- **Filter kind (random by system)**: low
+- **Parameters**: R=5.00, C=0.20, τ=1.00
+- **Input**: square (A=1.13, f=0.68 Hz)
 
 ### Useless judgement
 - **verdict**: **feral**
-- overshoot-ish: 0.751
-- wiggles: 27
-- FFT peak (output): 1.300 (arb.)
-- rough shape guess from |Y|/|X|: band/flat-ish
+- overshoot-ish: 0.848
+- wiggles: 13
+- FFT peak (output): 0.700 (arb.)
+- rough shape guess from |Y|/|X|: low-ish
 
-> A resonance-like thing happened. Please do not ask why.
+> We observed a rare event: uncontrolled confidence.
 
 ![result](result.svg)
