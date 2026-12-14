@@ -3,20 +3,20 @@
 Every day, GitHub Actions generates a **random dynamical system**
 and excites it with a **random input signal**.
 
-## Today's Result (2026-12-13)
+## Today's Result (2026-12-14)
 
-- **System**: RLC
-- **Filter kind (random by system)**: band
-- **Parameters**: R=0.603, L=2.00, C=0.20, ωn=1.58, ζ=0.095, Q=5.24
-- **Input**: noise (σ≈0.65)
+- **System**: RC
+- **Filter kind (random by system)**: high
+- **Parameters**: R=0.50, C=0.50, τ=0.25
+- **Input**: square (A=1.20, f=0.43 Hz)
 
 ### Useless judgement
-- **verdict**: **feral**
-- overshoot-ish: 1.157
-- wiggles: 1318
-- FFT peak (output): 0.200 (arb.)
-- rough shape guess from |Y|/|X|: low-ish
+- **verdict**: **restless**
+- overshoot-ish: 0.750
+- wiggles: 9
+- FFT peak (output): 0.400 (arb.)
+- rough shape guess from |Y|/|X|: band/flat-ish
 
-> The system chose violence (mathematically).
+> The system wiggled, then denied everything.
 
 ![result](result.svg)
