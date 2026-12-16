@@ -5,18 +5,18 @@ and excites it with a **random input signal**.
 
 ## Today's Result (2026-12-16)
 
-- **System**: RC
-- **Filter kind (random by system)**: low
-- **Parameters**: R=10.00, C=0.20, τ=2.00
-- **Input**: sine (A=0.93, f=1.74 Hz)
+- **System**: RLC
+- **Filter kind (random by system)**: high
+- **Parameters**: R=2.480, L=10.00, C=1.00, ωn=0.32, ζ=0.392, Q=1.27
+- **Input**: ramp (A=0.87)
 
 ### Useless judgement
 - **verdict**: **feral**
-- overshoot-ish: 1.187
-- wiggles: 34
-- FFT peak (output): 1.700 (arb.)
-- rough shape guess from |Y|/|X|: low-ish
+- overshoot-ish: 1.220
+- wiggles: 1
+- FFT peak (output): 0.100 (arb.)
+- rough shape guess from |Y|/|X|: high-ish
 
-> The system chose violence (mathematically).
+> We observed a rare event: uncontrolled confidence.
 
 ![result](result.svg)
