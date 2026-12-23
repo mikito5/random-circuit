@@ -3,20 +3,20 @@
 Every day, GitHub Actions generates a **random dynamical system**
 and excites it with a **random input signal**.
 
-## Today's Result (2026-12-22)
+## Today's Result (2026-12-23)
 
-- **System**: RC
+- **System**: RL
 - **Filter kind (random by system)**: low
-- **Parameters**: R=0.50, C=0.50, τ=0.25
-- **Input**: square (A=1.05, f=0.62 Hz)
+- **Parameters**: R=0.50, L=5.00, τ=10.00
+- **Input**: impulse (area≈0.87)
 
 ### Useless judgement
 - **verdict**: **feral**
-- overshoot-ish: 1.493
-- wiggles: 12
-- FFT peak (output): 0.600 (arb.)
+- overshoot-ish: 0.964
+- wiggles: 1
+- FFT peak (output): 0.100 (arb.)
 - rough shape guess from |Y|/|X|: low-ish
 
-> We observed a rare event: uncontrolled confidence.
+> The system chose violence (mathematically).
 
 ![result](result.svg)
