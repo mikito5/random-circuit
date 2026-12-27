@@ -3,20 +3,20 @@
 Every day, GitHub Actions generates a **random dynamical system**
 and excites it with a **random input signal**.
 
-## Today's Result (2026-12-26)
+## Today's Result (2026-12-27)
 
 - **System**: RLC
-- **Filter kind (random by system)**: low
-- **Parameters**: R=0.306, L=0.50, C=2.00, ωn=1.00, ζ=0.306, Q=1.63
-- **Input**: square (A=0.92, f=0.92 Hz)
+- **Filter kind (random by system)**: band
+- **Parameters**: R=0.248, L=2.00, C=2.00, ωn=0.50, ζ=0.124, Q=4.03
+- **Input**: square (A=1.21, f=0.56 Hz)
 
 ### Useless judgement
-- **verdict**: **feral**
-- overshoot-ish: 1.115
-- wiggles: 17
-- FFT peak (output): 0.100 (arb.)
+- **verdict**: **restless**
+- overshoot-ish: 0.756
+- wiggles: 11
+- FFT peak (output): 0.600 (arb.)
 - rough shape guess from |Y|/|X|: low-ish
 
-> We observed a rare event: uncontrolled confidence.
+> This is not chaos—just enthusiasm.
 
 ![result](result.svg)
